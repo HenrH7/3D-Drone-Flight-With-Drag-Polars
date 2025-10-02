@@ -4,9 +4,6 @@ Drone Mission Optimization
 
 Created on Monday Sep 22 2025
 
-process:
-    get flight path
-        optimal path to get from point A to point B
 """
 
 import math
@@ -179,3 +176,4 @@ class TwoPointMissionOptimizer:
 
             return result, time, total_E_Wh, path_points
         return None, None, None, None
+
